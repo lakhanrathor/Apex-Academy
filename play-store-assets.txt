@@ -1,0 +1,49 @@
+APEX CAREER ACADEMY - PLAY STORE SUBMISSION GUIDE
+=================================================
+
+APP DETAILS:
+- App Name: Apex Career Academy
+- Package ID: com.apexcareeracademy.sohaya  
+- Version: 1.0
+- Target Audience: Students (Classes 6-12) in Madhya Pradesh, India
+
+APP DESCRIPTION FOR PLAY STORE:
+-------------------------------
+Apex Career Academy Sohaya is a comprehensive educational platform designed specifically for students in Madhya Pradesh, India. Access digital textbooks, practice questions, mock tests, and interactive learning resources for Classes 6-12.
+
+Key Features:
+✓ Digital textbooks for all core subjects (Math, Science, Social Science, English, Hindi, Sanskrit)
+✓ Extensive question banks with practice exercises
+✓ Mock tests and quizzes with timer functionality
+✓ Bilingual interface (English/Hindi)
+✓ Offline access to downloaded content
+✓ Progress tracking and performance analytics
+✓ Grammar lessons and interactive exercises
+
+Perfect for CBSE curriculum students looking to enhance their learning experience with modern digital tools.
+
+REQUIRED PLAY STORE ASSETS:
+---------------------------
+✓ App Icon: Generated (attached_assets/generated_images/Educational_app_icon_design_590c25af.png)
+- Screenshots: Need 2-8 screenshots (phone + tablet)
+- Feature Graphic: 1024x500 banner image
+- Privacy Policy: Required for all apps
+- Content Rating: Educational/Everyone
+
+PERMISSIONS USED:
+-----------------
+- Internet: For online content and updates
+- Storage: For offline content access
+- Network State: To check connection status
+- Wake Lock: To prevent screen timeout during tests
+
+CATEGORIES:
+-----------
+- Primary: Education
+- Secondary: Books & Reference
+
+TARGET AUDIENCE:
+----------------
+- Age Range: 13+ (suitable for middle/high school students)
+- Geography: India (Madhya Pradesh focus)
+- Language: English, Hindi

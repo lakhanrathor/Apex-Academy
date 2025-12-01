@@ -1,0 +1,471 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: linear-gradient(135deg, hsl(220, 100%, 99%) 0%, hsl(210, 100%, 97%) 100%);
+  --foreground: hsl(222.2, 84%, 4.9%);
+  --card: hsl(0, 0%, 100%);
+  --card-foreground: hsl(222.2, 84%, 4.9%);
+  --popover: hsl(0, 0%, 100%);
+  --popover-foreground: hsl(222.2, 84%, 4.9%);
+  
+  /* Enhanced Student-Friendly Colors */
+  --primary: hsl(242, 94%, 67%);  /* Bright Purple-Blue */
+  --primary-foreground: hsl(0, 0%, 100%);
+  --secondary: hsl(142, 85%, 45%);  /* Vibrant Green */
+  --secondary-foreground: hsl(0, 0%, 100%);
+  --accent: hsl(25, 95%, 53%);  /* Warm Orange */
+  --accent-foreground: hsl(0, 0%, 100%);
+  
+  /* Additional Fun Colors for Education */
+  --success: hsl(142, 85%, 45%);
+  --warning: hsl(45, 100%, 60%);
+  --info: hsl(210, 100%, 65%);
+  --pink: hsl(330, 100%, 70%);
+  --purple: hsl(270, 100%, 70%);
+  --cyan: hsl(180, 100%, 60%);
+  
+  --muted: hsl(210, 40%, 96%);
+  --muted-foreground: hsl(215.4, 16.3%, 46.9%);
+  --destructive: hsl(356.3, 90.6%, 54.3%);
+  --destructive-foreground: hsl(0, 0%, 100%);
+  --border: hsl(214.3, 31.8%, 91.4%);
+  --input: hsl(0, 0%, 100%);
+  --ring: hsl(242, 94%, 67%);
+  
+  /* Enhanced Chart Colors */
+  --chart-1: hsl(242, 94%, 67%);
+  --chart-2: hsl(142, 85%, 45%);
+  --chart-3: hsl(25, 95%, 53%);
+  --chart-4: hsl(330, 100%, 70%);
+  --chart-5: hsl(270, 100%, 70%);
+  
+  --radius: 0.75rem;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-serif: Georgia, serif;
+  --font-mono: 'JetBrains Mono', Menlo, monospace;
+  
+  /* Enhanced Shadows for Depth */
+  --shadow-xs: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-sm: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+  --shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --shadow-md: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  --shadow-lg: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+  --shadow-xl: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+  --shadow-2xl: 0 35px 60px -12px rgb(0 0 0 / 0.35);
+  
+  /* Animation Variables */
+  --animation-duration: 0.3s;
+  --bounce-duration: 0.6s;
+}
+
+.dark {
+  --background: hsl(0, 0%, 0%);
+  --foreground: hsl(200, 6.7%, 91.2%);
+  --card: hsl(228, 9.8%, 10%);
+  --card-foreground: hsl(0, 0%, 85.1%);
+  --popover: hsl(0, 0%, 0%);
+  --popover-foreground: hsl(200, 6.7%, 91.2%);
+  --primary: hsl(221.2, 83.2%, 53.3%);
+  --primary-foreground: hsl(210, 40%, 98%);
+  --secondary: hsl(162.9, 84%, 35.5%);
+  --secondary-foreground: hsl(210, 40%, 98%);
+  --muted: hsl(0, 0%, 9.4%);
+  --muted-foreground: hsl(210, 3.4%, 46.3%);
+  --accent: hsl(20.5, 90.2%, 48.2%);
+  --accent-foreground: hsl(210, 40%, 98%);
+  --destructive: hsl(356.3, 90.6%, 54.3%);
+  --destructive-foreground: hsl(0, 0%, 100%);
+  --border: hsl(210, 5.3%, 14.9%);
+  --input: hsl(207.7, 27.7%, 18.4%);
+  --ring: hsl(221.2, 83.2%, 53.3%);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+  }
+}
+
+/* Enhanced Backgrounds and Effects */
+.hero-bg {
+  background: linear-gradient(135deg, hsl(242, 94%, 67%) 0%, hsl(142, 85%, 45%) 50%, hsl(25, 95%, 53%) 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-bg::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(circle at 20% 20%, rgba(255, 255, 255, 0.1) 0%, transparent 50%),
+              radial-gradient(circle at 80% 80%, rgba(255, 255, 255, 0.1) 0%, transparent 50%);
+  pointer-events: none;
+}
+
+.card-gradient-math {
+  background: linear-gradient(135deg, hsl(242, 94%, 67%) 0%, hsl(270, 100%, 70%) 100%);
+}
+
+.card-gradient-science {
+  background: linear-gradient(135deg, hsl(142, 85%, 45%) 0%, hsl(180, 100%, 60%) 100%);
+}
+
+.card-gradient-english {
+  background: linear-gradient(135deg, hsl(25, 95%, 53%) 0%, hsl(45, 100%, 60%) 100%);
+}
+
+.card-gradient-social {
+  background: linear-gradient(135deg, hsl(330, 100%, 70%) 0%, hsl(356.3, 90.6%, 54.3%) 100%);
+}
+
+.floating-animation {
+  animation: floating 3s ease-in-out infinite;
+}
+
+.pulse-animation {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+.bounce-in {
+  animation: bounceIn var(--bounce-duration) ease-out;
+}
+
+.slide-up {
+  animation: slideUp var(--animation-duration) ease-out;
+}
+
+.scale-hover {
+  transition: transform var(--animation-duration) ease, box-shadow var(--animation-duration) ease;
+}
+
+.scale-hover:hover {
+  transform: scale(1.05);
+  box-shadow: var(--shadow-xl);
+}
+
+.scroll-smooth {
+  scroll-behavior: smooth;
+}
+
+/* Keyframe Animations */
+@keyframes floating {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes bounceIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.3);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.05);
+  }
+  70% {
+    transform: scale(0.9);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200px 0;
+  }
+  100% {
+    background-position: calc(200px + 100%) 0;
+  }
+}
+
+.shimmer {
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.4) 50%,
+    transparent 100%
+  );
+  background-size: 200px 100%;
+  animation: shimmer 2s infinite;
+}
+
+/* Enhanced Button Styles */
+.btn-fun {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, hsl(242, 94%, 67%) 0%, hsl(270, 100%, 70%) 100%);
+  color: white;
+  border-radius: var(--radius);
+  padding: 0.75rem 1.5rem;
+  font-weight: 600;
+  transition: all var(--animation-duration) ease;
+  box-shadow: var(--shadow-md);
+}
+
+.btn-fun:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-xl);
+}
+
+.btn-fun:active {
+  transform: translateY(0);
+  box-shadow: var(--shadow);
+}
+
+/* Progress Bar Styles */
+.progress-ring {
+  transition: stroke-dashoffset 0.35s;
+  transform: rotate(-90deg);
+  transform-origin: 50% 50%;
+}
+
+/* Achievement Badge */
+.achievement-badge {
+  background: linear-gradient(135deg, hsl(45, 100%, 60%) 0%, hsl(25, 95%, 53%) 100%);
+  color: white;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  box-shadow: var(--shadow-lg);
+  animation: pulse 2s infinite;
+}
+
+/* Card Enhancement */
+.enhanced-card {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.9) 0%, rgba(255, 255, 255, 0.6) 100%);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: var(--shadow-lg);
+  transition: all var(--animation-duration) ease;
+}
+
+.enhanced-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-2xl);
+}
+
+/* Glassmorphism Effect */
+.glass-card {
+  background: rgba(255, 255, 255, 0.25);
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+  backdrop-filter: blur(4px);
+  border-radius: var(--radius);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+/* Dialog and Form Improvements */
+[data-radix-popper-content-wrapper] {
+  z-index: 50;
+}
+
+/* Dialog Content Styling */
+[role="dialog"] {
+  background: hsl(0, 0%, 100%) !important;
+  color: hsl(222.2, 84%, 4.9%) !important;
+}
+
+/* Form Input Styling */
+input, 
+input[type="text"], 
+input[type="number"], 
+input[type="email"], 
+input[type="password"],
+input[type="url"],
+input[type="file"],
+.form-input {
+  background: hsl(0, 0%, 98%) !important;
+  color: hsl(222.2, 84%, 4.9%) !important;
+  border: 2px solid hsl(214.3, 31.8%, 80%) !important;
+  border-radius: 6px !important;
+  padding: 8px 12px !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1) !important;
+  min-height: 40px !important;
+  width: 100% !important;
+  display: block !important;
+}
+
+/* Form Labels */
+label,
+.form-label {
+  color: hsl(222.2, 84%, 4.9%) !important;
+  font-weight: 600;
+  margin-bottom: 4px !important;
+  display: block !important;
+}
+
+/* Textarea Styling */
+textarea,
+.form-textarea {
+  background: hsl(0, 0%, 98%) !important;
+  color: hsl(222.2, 84%, 4.9%) !important;
+  border: 2px solid hsl(214.3, 31.8%, 80%) !important;
+  border-radius: 6px !important;
+  padding: 8px 12px !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Select Dropdown Styling */
+[role="combobox"],
+.select-trigger {
+  background: hsl(0, 0%, 98%) !important;
+  color: hsl(222.2, 84%, 4.9%) !important;
+  border: 2px solid hsl(214.3, 31.8%, 80%) !important;
+  border-radius: 6px !important;
+  padding: 8px 12px !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Select Content */
+[role="listbox"],
+.select-content {
+  background: hsl(0, 0%, 100%) !important;
+  color: hsl(222.2, 84%, 4.9%) !important;
+  border: 1px solid hsl(214.3, 31.8%, 91.4%) !important;
+}
+
+/* Select Items */
+[role="option"] {
+  background: hsl(0, 0%, 100%) !important;
+  color: hsl(222.2, 84%, 4.9%) !important;
+}
+
+[role="option"]:hover {
+  background: hsl(210, 40%, 96%) !important;
+  color: hsl(222.2, 84%, 4.9%) !important;
+}
+
+/* Focus States for Better Interaction */
+input:focus,
+input[type="text"]:focus, 
+input[type="number"]:focus, 
+input[type="email"]:focus, 
+input[type="password"]:focus,
+input[type="url"]:focus,
+input[type="file"]:focus,
+textarea:focus,
+[role="combobox"]:focus {
+  outline: none !important;
+  border-color: hsl(242, 94%, 67%) !important;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1) !important;
+}
+
+/* Placeholder text visibility */
+input::placeholder,
+textarea::placeholder {
+  color: hsl(215.4, 16.3%, 56.9%) !important;
+  opacity: 0.7 !important;
+}
+
+/* Ensure all form controls are visible - Additional overrides */
+.form-control input,
+.form-control textarea,
+.form-control select,
+[data-testid*="input"],
+[data-testid*="textarea"],
+[data-testid*="select"] {
+  background: hsl(0, 0%, 98%) !important;
+  color: hsl(222.2, 84%, 4.9%) !important;
+  border: 2px solid hsl(214.3, 31.8%, 80%) !important;
+  border-radius: 6px !important;
+  padding: 8px 12px !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1) !important;
+  min-height: 40px !important;
+  width: 100% !important;
+  display: block !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+/* Force visibility on all shadcn components */
+.relative input,
+.flex input,
+.w-full input {
+  background: hsl(0, 0%, 98%) !important;
+  color: hsl(222.2, 84%, 4.9%) !important;
+  border: 2px solid hsl(214.3, 31.8%, 80%) !important;
+}
+
+/* Toast/Popup Notifications Styling */
+[data-sonner-toaster] {
+  position: fixed !important;
+  z-index: 9999 !important;
+}
+
+[data-sonner-toast] {
+  background: hsl(0, 0%, 100%) !important;
+  color: hsl(222.2, 84%, 4.9%) !important;
+  border: 2px solid hsl(214.3, 31.8%, 80%) !important;
+  border-radius: 8px !important;
+  padding: 16px !important;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15) !important;
+  font-weight: 500 !important;
+  min-height: 48px !important;
+  display: flex !important;
+  align-items: center !important;
+}
+
+[data-sonner-toast][data-type="success"] {
+  background: hsl(142, 85%, 96%) !important;
+  color: hsl(142, 85%, 25%) !important;
+  border-color: hsl(142, 85%, 45%) !important;
+}
+
+[data-sonner-toast][data-type="error"] {
+  background: hsl(356.3, 90.6%, 96%) !important;
+  color: hsl(356.3, 90.6%, 25%) !important;
+  border-color: hsl(356.3, 90.6%, 54.3%) !important;
+}
+
+[data-sonner-toast][data-type="warning"] {
+  background: hsl(45, 100%, 96%) !important;
+  color: hsl(45, 100%, 25%) !important;
+  border-color: hsl(45, 100%, 60%) !important;
+}
+
+/* Toast close button */
+[data-sonner-toast] button {
+  background: transparent !important;
+  color: inherit !important;
+  border: none !important;
+  cursor: pointer !important;
+}
+
+/* Alternative toast styling for shadcn toast */
+.toast,
+[role="alert"] {
+  background: hsl(0, 0%, 100%) !important;
+  color: hsl(222.2, 84%, 4.9%) !important;
+  border: 2px solid hsl(214.3, 31.8%, 80%) !important;
+  border-radius: 8px !important;
+  padding: 16px !important;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15) !important;
+  font-weight: 500 !important;
+}
